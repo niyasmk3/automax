@@ -1,0 +1,14 @@
+interface:
+  display_name: Build AI Outcomes
+  short_description: Find paid customer outcomes and build AI workflows
+  default_prompt: Use $build-ai-outcomes to assess this product, pick one measurable
+    customer outcome, and ask to build the AI workflow if missing.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
